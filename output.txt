@@ -1,0 +1,323 @@
+API Key loaded
+Python agent created
+SE agent created
+StudyBuddy agent created
+Calling StudyBuddy Agent
+
+ ### Created new session: debug_session_id
+
+User > Generate me 7 python questions and 3 software engineering questions.
+Warning: there are non-text parts in the response: ['function_call', 'function_call'], returning concatenated text result from text parts. Check the full candidates.content.parts accessor to get the full model response.
+study_buddy_agent > I have generated the questions for you:
+
+**Python Questions:**
+
+1.  Which of the following is the correct way to declare a variable in Python?
+    a. var x = 10;
+    b. x = 10
+    c. int x = 10;
+    d. declare x as 10;
+    **Answer: b**
+
+2.  What will be the output of the following code snippet?
+    ```python
+    print(5 + 3 * 2)
+    ```
+    a. 16
+    b. 11
+    c. 24
+    d. Error
+    **Answer: b**
+
+3.  Which data type is used to store a sequence of characters in Python?
+    a. int
+    b. float
+    c. str
+    d. bool
+    **Answer: c**
+
+4.  What is the keyword used to define a function in Python?
+    a. function
+    b. define
+    c. def
+    d. fun
+    **Answer: c**
+
+5.  Which of the following is an immutable data type in Python?
+    a. list
+    b. dictionary
+    c. set
+    d. tuple
+    **Answer: d**
+
+**Software Engineering Questions:**
+
+1.  Which of the following is NOT a core principle of Agile software development?       
+    a. Responding to change over following a plan
+    b. Individuals and interactions over processes and tools
+    c. Comprehensive documentation over working software
+    d. Customer collaboration over contract negotiation
+    **Answer: c**
+
+2.  What is the primary goal of the requirements gathering phase in software engineering?
+    a. To design the user interface
+    b. To identify and document what the software needs to do
+    c. To write the actual code for the software
+    d. To test the software for bugs
+    **Answer: b**
+
+3.  Which software development model follows a sequential, linear approach where each phase must be completed before the next begins?
+    a. Agile Model
+    b. Spiral Model
+    c. Waterfall Model
+    d. Iterative Model
+    **Answer: c**
+[Event(model_version='gemini-2.5-flash-lite', content=Content(
+  parts=[
+    Part(
+      function_call=FunctionCall(
+        args={
+          'request': 'Generate 7 MCQs for Python subject'
+        },
+        id='adk-603fe4c9-d2dd-4b3a-be1b-7fec778068f3',
+        name='python_agent'
+      )
+    ),
+    Part(
+      function_call=FunctionCall(
+        args={
+          'request': 'Generate 3 MCQs for Software Engineering subject'
+        },
+        id='adk-355ed122-9da8-4807-b67b-d95e62441527',
+        name='se_agent'
+      )
+    ),
+  ],
+  role='model'
+), grounding_metadata=None, partial=None, turn_complete=None, finish_reason=<FinishReason.STOP: 'STOP'>, error_code=None, error_message=None, interrupted=None, custom_metadata=None, usage_metadata=GenerateContentResponseUsageMetadata(
+  candidates_token_count=45,
+  prompt_token_count=297,
+  prompt_tokens_details=[
+    ModalityTokenCount(
+      modality=<MediaModality.TEXT: 'TEXT'>,
+      token_count=297
+    ),
+  ],
+  total_token_count=342
+), live_session_resumption_update=None, input_transcription=None, output_transcription=None, avg_logprobs=None, logprobs_result=None, cache_metadata=None, citation_metadata=None, interaction_id=None, invocation_id='e-8ca8f1d8-84d8-437e-bc6c-fd5f153ee505', author='study_buddy_agent', actions=EventActions(skip_summarization=None, state_delta={}, artifact_delta={}, transfer_to_agent=None, escalate=None, requested_auth_configs={}, requested_tool_confirmations={}, compaction=None, end_of_agent=None, agent_state=None, rewind_before_invocation_id=None), long_running_tool_ids=set(), branch=None, id='4e97e5c6-5692-4e47-9209-cc6a0e66a6fb', timestamp=1771006312.193883), Event(model_version=None, content=Content(
+  parts=[
+    Part(
+      function_response=FunctionResponse(
+        id='adk-603fe4c9-d2dd-4b3a-be1b-7fec778068f3',
+        name='python_agent',
+        response={
+          'result': """```json
+{
+    "1": {
+        "question": "Which of the following is the correct way to declare a variable in Python?",
+        "options": {
+            "a": "var x = 10;",
+            "b": "x = 10",
+            "c": "int x = 10;",
+            "d": "declare x as 10;"
+        },
+        "answer": "b"
+    },
+    "2": {
+        "question": "What will be the output of the following code snippet?\n```python\nprint(5 + 3 * 2)\n```",
+        "options": {
+            "a": "16",
+            "b": "11",
+            "c": "24",
+            "d": "Error"
+        },
+        "answer": "b"
+    },
+    "3": {
+        "question": "Which data type is used to store a sequence of characters in Python?",
+        "options": {
+            "a": "int",
+            "b": "float",
+            "c": "str",
+            "d": "bool"
+        },
+        "answer": "c"
+    },
+    "4": {
+        "question": "What is the keyword used to define a function in Python?",
+        "options": {
+            "a": "function",
+            "b": "define",
+            "c": "def",
+            "d": "fun"
+        },
+        "answer": "c"
+    },
+    "5": {
+        "question": "Which of the following is an immutable data type in Python?",      
+        "options": {
+            "a": "list",
+            "b": "dictionary",
+            "c": "set",
+            "d": "tuple"
+        },
+        "answer": "d"
+    }
+}
+```"""
+        }
+      )
+    ),
+    Part(
+      function_response=FunctionResponse(
+        id='adk-355ed122-9da8-4807-b67b-d95e62441527',
+        name='se_agent',
+        response={
+          'result': """```json
+{
+  "1": {
+    "question": "Which of the following is NOT a core principle of Agile software development?",
+    "options": {
+      "a": "Responding to change over following a plan",
+      "b": "Individuals and interactions over processes and tools",
+      "c": "Comprehensive documentation over working software",
+      "d": "Customer collaboration over contract negotiation"
+    },
+    "answer": "c"
+  },
+  "2": {
+    "question": "What is the primary goal of the requirements gathering phase in software engineering?",
+    "options": {
+      "a": "To design the user interface",
+      "b": "To identify and document what the software needs to do",
+      "c": "To write the actual code for the software",
+      "d": "To test the software for bugs"
+    },
+    "answer": "b"
+  },
+  "3": {
+    "question": "Which software development model follows a sequential, linear approach where each phase must be completed before the next begins?",
+    "options": {
+      "a": "Agile Model",
+      "b": "Spiral Model",
+      "c": "Waterfall Model",
+      "d": "Iterative Model"
+    },
+    "answer": "c"
+  },
+  "4": {
+    "question": "What does 'debugging' refer to in software engineering?",
+    "options": {
+      "a": "Designing the overall architecture of the software",
+      "b": "Writing new features for the software",
+      "c": "Identifying and removing errors (bugs) from the software",
+      "d": "Creating documentation for the software"
+    },
+    "answer": "c"
+  },
+  "5": {
+    "question": "Which of the following is a type of software testing that verifies the behavior of a specific component or module of the software?",
+    "options": {
+      "a": "System Testing",
+      "b": "Integration Testing",
+      "c": "Acceptance Testing",
+      "d": "Unit Testing"
+    },
+    "answer": "d"
+  }
+}
+```"""
+        }
+      )
+    ),
+  ],
+  role='user'
+), grounding_metadata=None, partial=None, turn_complete=None, finish_reason=None, error_code=None, error_message=None, interrupted=None, custom_metadata=None, usage_metadata=None, live_session_resumption_update=None, input_transcription=None, output_transcription=None, avg_logprobs=None, logprobs_result=None, cache_metadata=None, citation_metadata=None, interaction_id=None, invocation_id='e-8ca8f1d8-84d8-437e-bc6c-fd5f153ee505', author='study_buddy_agent', actions=EventActions(skip_summarization=None, state_delta={}, artifact_delta={}, transfer_to_agent=None, escalate=None, requested_auth_configs={}, requested_tool_confirmations={}, compaction=None, end_of_agent=None, agent_state=None, rewind_before_invocation_id=None), long_running_tool_ids=None, branch=None, id='75282df2-a2c5-42b2-979a-37e54c7306e6', timestamp=1771006317.537576), Event(model_version='gemini-2.5-flash-lite', content=Content(
+  parts=[
+    Part(
+      text="""I have generated the questions for you:
+
+**Python Questions:**
+
+1.  Which of the following is the correct way to declare a variable in Python?
+    a. var x = 10;
+    b. x = 10
+    c. int x = 10;
+    d. declare x as 10;
+    **Answer: b**
+
+2.  What will be the output of the following code snippet?
+    """
+    ),
+    Part(
+      text="""```python
+    print(5 + 3 * 2)
+    ```"""
+    ),
+    Part(
+      text="""
+    a. 16
+    b. 11
+    c. 24
+    d. Error
+    **Answer: b**
+
+3.  Which data type is used to store a sequence of characters in Python?
+    a. int
+    b. float
+    c. str
+    d. bool
+    **Answer: c**
+
+4.  What is the keyword used to define a function in Python?
+    a. function
+    b. define
+    c. def
+    d. fun
+    **Answer: c**
+
+5.  Which of the following is an immutable data type in Python?
+    a. list
+    b. dictionary
+    c. set
+    d. tuple
+    **Answer: d**
+
+**Software Engineering Questions:**
+
+1.  Which of the following is NOT a core principle of Agile software development?       
+    a. Responding to change over following a plan
+    b. Individuals and interactions over processes and tools
+    c. Comprehensive documentation over working software
+    d. Customer collaboration over contract negotiation
+    **Answer: c**
+
+2.  What is the primary goal of the requirements gathering phase in software engineering?
+    a. To design the user interface
+    b. To identify and document what the software needs to do
+    c. To write the actual code for the software
+    d. To test the software for bugs
+    **Answer: b**
+
+3.  Which software development model follows a sequential, linear approach where each phase must be completed before the next begins?
+    a. Agile Model
+    b. Spiral Model
+    c. Waterfall Model
+    d. Iterative Model
+    **Answer: c**"""
+    ),
+  ],
+  role='model'
+), grounding_metadata=None, partial=None, turn_complete=None, finish_reason=<FinishReason.STOP: 'STOP'>, error_code=None, error_message=None, interrupted=None, custom_metadata=None, usage_metadata=GenerateContentResponseUsageMetadata(
+  candidates_token_count=479,
+  prompt_token_count=1346,
+  prompt_tokens_details=[
+    ModalityTokenCount(
+      modality=<MediaModality.TEXT: 'TEXT'>,
+      token_count=1346
+    ),
+  ],
+  total_token_count=1825
+), live_session_resumption_update=None, input_transcription=None, output_transcription=None, avg_logprobs=None, logprobs_result=None, cache_metadata=None, citation_metadata=None, interaction_id=None, invocation_id='e-8ca8f1d8-84d8-437e-bc6c-fd5f153ee505', author='study_buddy_agent', actions=EventActions(skip_summarization=None, state_delta={}, artifact_delta={}, transfer_to_agent=None, escalate=None, requested_auth_configs={}, requested_tool_confirmations={}, compaction=None, end_of_agent=None, agent_state=None, rewind_before_invocation_id=None), long_running_tool_ids=None, branch=None, id='f868c440-81ba-4813-ab91-bb82e49b234e', timestamp=1771006321.895925)]
+
+(studybuddyai) D:\Project\StudyBuddyAI>
